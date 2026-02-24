@@ -1,0 +1,93 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+  color: white;
+}
+
+body {
+  background: #42081e;
+  font-family: "Exo 2", sans-serif;
+  color: rgb(255, 255, 255);
+}
+
+main {
+  display: grid;
+  place-items: center;
+  height: 100vh;
+}
+
+.container {
+  max-width: 100%;
+  padding: 25px;
+}
+
+.main-title {
+  margin-bottom: 25px;
+}
+
+.wraper {
+  margin: 0 auto;
+  text-align: center;
+
+  background: radial-gradient(circle, rgb(243, 255, 187) 0%, rgb(255, 175, 175) 100%);
+  border-radius: 45px;
+  border: 0px;
+  box-shadow:
+    0 0 1px rgb(214, 223, 174),
+    /* Inner glow */
+    0 0 15px rgb(214, 223, 174),
+    /* Medium glow */
+    0 0 15px rgb(214, 223, 174),
+    /* Outer glow */
+    0 0 1px rgb(214, 223, 174);
+}
+
+.main-title {
+  color: #311010;
+}
+
+.recipes {
+  display: flex;
+  gap: 50px;
+}
+
+.card-title {
+  max-width: 250px;
+  font-weight: 500;
+  color: #311010;
+}
+
+.card-img {
+  max-width: 250px;
+  height: 450px;
+  object-fit: cover;
+  transition: all 300ms ease;
+  margin-bottom: 20px;
+}
+
+.card-img:hover {
+  border-radius: 15px;
+  border: 1px solid rgb(214, 223, 174);
+  box-shadow:
+    0 0 1px rgb(233, 255, 137),
+    /* Inner glow */
+    0 0 15px rgb(233, 255, 137),
+    /* Medium glow */
+    0 0 15px rgb(233, 255, 137),
+    /* Outer glow */
+    0 0 1px rgb(233, 255, 137);
+}
+
+.cardhover {
+  transition: all 300ms ease;
+}
+
+.cardhover:hover {
+  transform: scale(1.05);
+
+}
